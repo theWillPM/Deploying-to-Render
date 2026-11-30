@@ -23,7 +23,8 @@ async function connectToDatabase() {
         await client.connect();
         console.log("Connected");
         // And create the new user:
-        // await createUser(client, newUser);
+        await createUser(client, newUser);
+        console.log("Created user");
     } catch (e) {
         console.error(e);
     } finally {
@@ -54,7 +55,7 @@ async function listDatabases(client) {
 
 // Define a new user:
 const newUser = {
-    username: "WillMunhoz",
+    username: "WillMunhoz Created By RENDER",
     email: "wpereiramunhoz@bowvalleycollege.ca"
 }
 
