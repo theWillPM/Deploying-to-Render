@@ -1,16 +1,24 @@
 {
   "name": "class-17---mongodb",
   "version": "1.0.0",
-  "description": "",
+  "description": "Deploying my first Render service - in-class",
   "main": "mongo.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theWillPM/Deploying-to-Render.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/theWillPM/Deploying-to-Render/issues"
+  },
+  "homepage": "https://github.com/theWillPM/Deploying-to-Render#readme",
   "dependencies": {
-    "dotenv": "^18.0.10"
+    "mongodb": "^7.9.1"
   }
 }
