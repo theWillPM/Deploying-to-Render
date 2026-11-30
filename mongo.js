@@ -1,6 +1,6 @@
 // First, let's import the mongoclient. Make sure to run "npm i mongodb" in this folder first.
 const { MongoClient } = require('mongodb');
-// require('dotenv').config(); // this automatically scans for .env and injects their values into the process.argv array
+require('dotenv').config(); // this automatically scans for .env and injects their values into the process.argv array
 
 
 // Let's set up our database connection:
@@ -21,6 +21,7 @@ async function connectToDatabase() {
     try {
         // Let's try to connect to our cluster:
         await client.connect();
+        console.log("Connected");
         // And create the new user:
         // await createUser(client, newUser);
     } catch (e) {
@@ -28,6 +29,7 @@ async function connectToDatabase() {
     } finally {
         // We'll close the connection afterward.
         await client.close();
+        console.log("Disconnected");
     }
 }
 
