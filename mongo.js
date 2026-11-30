@@ -1,6 +1,6 @@
 // First, let's import the mongoclient. Make sure to run "npm i mongodb" in this folder first.
 const { MongoClient } = require('mongodb');
-require('dotenv').config(); // this automatically scans for .env and injects their values into the process.argv array
+// require('dotenv').config(); // this automatically scans for .env and injects their values into the process.argv array
 
 
 // Let's set up our database connection:
